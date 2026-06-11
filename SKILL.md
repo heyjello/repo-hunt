@@ -1,6 +1,6 @@
 ---
 name: repo-hunt
-description: Use when searching for GitHub repositories, libraries, packages, frameworks, developer tools, or open-source projects and needing ranked recommendations based on fit, maintenance, adoption, quality, sentiment, and license risk.
+description: Use when finding, comparing, choosing, or ranking GitHub repositories, open-source packages, libraries, frameworks, SDKs, developer tools, or project alternatives, especially when the user needs evidence on fit, maintenance, adoption integrity, quality, community sentiment, license risk, fake-star risk, or company-safe package selection.
 ---
 
 # Repo Hunt
