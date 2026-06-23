@@ -67,10 +67,73 @@ Repo Hunt does not provide legal advice. Company adoption still needs normal leg
 
 ## Install
 
-Clone this repository or copy the skill folder into the skill directory used by your agent environment.
+### No-clone skill install
+
+Install Repo Hunt into Claude Code, Codex, Cursor, or all three without cloning the repo:
 
 ```bash
-git clone https://github.com/heyjello/repo-hunt.git
+npx repo-hunt install --platform claude
+npx repo-hunt install --platform codex
+npx repo-hunt install --platform cursor
+npx repo-hunt install --platform all
+```
+
+Use `--force` to replace an existing installed copy:
+
+```bash
+npx repo-hunt install --platform all --force
+```
+
+The installer writes the skill to user-level agent skill directories:
+
+| Platform | Destination |
+| --- | --- |
+| Claude Code | `~/.claude/skills/repo-hunt` |
+| Codex | `~/.agents/skills/repo-hunt` |
+| Cursor | `~/.cursor/skills/repo-hunt` |
+
+### Claude Code plugin marketplace
+
+After this repo is registered as a Claude Code marketplace, install the namespaced plugin skill:
+
+```text
+/plugin marketplace add heyjello/repo-hunt
+/plugin install repo-hunt@repo-hunt
+```
+
+The skill is then available as `/repo-hunt:repo-hunt`.
+
+### OpenAI Codex plugin marketplace
+
+Register this repo as a Codex marketplace:
+
+```bash
+codex plugin marketplace add heyjello/repo-hunt
+```
+
+Then open the plugin browser and install `repo-hunt`:
+
+```text
+/plugins
+```
+
+### Cursor GitHub import or plugin
+
+Cursor can import agent skills from GitHub repository links:
+
+1. Open **Cursor Settings -> Rules**.
+2. In **Project Rules**, choose **Add Rule**.
+3. Select **Remote Rule (Github)**.
+4. Enter `https://github.com/heyjello/repo-hunt`.
+
+This repo also includes `.cursor-plugin/plugin.json` so it can be submitted to the Cursor plugin marketplace or imported into a team marketplace.
+
+### Direct clone fallback
+
+If you want a local editable copy instead of a package or marketplace install:
+
+```bash
+git clone https://github.com/heyjello/repo-hunt.git ~/.agents/skills/repo-hunt
 ```
 
 The runtime skill is in `SKILL.md`, with supporting references in `references/`.

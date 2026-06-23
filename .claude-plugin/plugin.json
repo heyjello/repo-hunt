@@ -1,0 +1,21 @@
+{
+  "name": "repo-hunt",
+  "description": "Find trustworthy GitHub repositories and open-source packages by evidence, not stars alone.",
+  "version": "0.1.0",
+  "author": {
+    "name": "heyjello"
+  },
+  "homepage": "https://github.com/heyjello/repo-hunt",
+  "repository": "https://github.com/heyjello/repo-hunt",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "repositories",
+    "open-source",
+    "claude-skill",
+    "codex-skill",
+    "cursor-skill",
+    "agent-skills",
+    "package-discovery"
+  ]
+}
