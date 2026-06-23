@@ -1,0 +1,20 @@
+{
+  "name": "repo-hunt",
+  "interface": {
+    "displayName": "Repo Hunt"
+  },
+  "plugins": [
+    {
+      "name": "repo-hunt",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

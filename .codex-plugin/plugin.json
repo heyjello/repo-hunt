@@ -1,0 +1,41 @@
+{
+  "name": "repo-hunt",
+  "version": "0.1.0",
+  "description": "Find trustworthy GitHub repositories and open-source packages by evidence, not stars alone.",
+  "author": {
+    "name": "heyjello",
+    "url": "https://github.com/heyjello"
+  },
+  "homepage": "https://github.com/heyjello/repo-hunt",
+  "repository": "https://github.com/heyjello/repo-hunt",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "repositories",
+    "open-source",
+    "claude-skill",
+    "codex-skill",
+    "cursor-skill",
+    "agent-skills",
+    "package-discovery"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Repo Hunt",
+    "shortDescription": "Find and compare trustworthy repositories by evidence.",
+    "longDescription": "Repo Hunt helps agents find, compare, and rank GitHub repositories, packages, SDKs, and developer tools by fit, maintenance, adoption integrity, quality, license risk, and external validation instead of stars alone.",
+    "developerName": "heyjello",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Network"
+    ],
+    "websiteURL": "https://github.com/heyjello/repo-hunt",
+    "privacyPolicyURL": "https://github.com/heyjello/repo-hunt/blob/main/README.md",
+    "termsOfServiceURL": "https://github.com/heyjello/repo-hunt/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Use Repo Hunt to find the best repository for:"
+    ],
+    "brandColor": "#111111"
+  }
+}

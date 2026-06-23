@@ -1,0 +1,53 @@
+{
+  "name": "repo-hunt",
+  "version": "0.1.0",
+  "description": "Agent skill for finding trustworthy GitHub repositories and open-source packages by evidence, not stars alone.",
+  "type": "module",
+  "bin": {
+    "repo-hunt": "bin/repo-hunt.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    ".agents/",
+    ".claude-plugin/",
+    ".codex-plugin/",
+    ".cursor-plugin/",
+    "skills/",
+    "SKILL.md",
+    "references/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "github",
+    "repositories",
+    "open-source",
+    "package-discovery",
+    "repo-search",
+    "claude-skill",
+    "codex-skill",
+    "cursor-skill",
+    "agent-skills",
+    "developer-tools",
+    "license-risk",
+    "fake-stars"
+  ],
+  "author": "heyjello",
+  "license": "MIT",
+  "homepage": "https://github.com/heyjello/repo-hunt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heyjello/repo-hunt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heyjello/repo-hunt/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
